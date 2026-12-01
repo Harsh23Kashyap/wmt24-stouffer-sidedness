@@ -1,0 +1,86 @@
+{
+ "paper": {
+  "title": "Findings of the WMT24 General Machine Translation Shared Task: The LLM Era Is Here but MT Is Not Solved Yet",
+  "version": "DOI 10.18653/v1/2024.wmt-1.1",
+  "url": "https://aclanthology.org/2024.wmt-1.1.pdf",
+  "pdf_sha256": "d2025c71e60c60561aeb54380331e57814e45ad5ec95740512656d406a4d0480"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction (including the Findings bullet list)",
+  "6.4 domain results and Tables 7 and 8 (pages 12 and 13)",
+  "6.5 Clustering of ESA compared to DA+SQM",
+  "7 Official Ranking Results",
+  "7.1 Human Ranking Computation",
+  "7.2 Verbosity of LLMs",
+  "7.3 Human Ranking Discussion",
+  "7.4 Official Ranking Results Tables (all 11 language pairs)",
+  "9 Conclusions",
+  "10 Limitations"
+ ],
+ "pages_total": 46,
+ "pages_read": 8,
+ "pages_read_list": [
+  1,
+  2,
+  12,
+  13,
+  14,
+  15,
+  16,
+  20
+ ],
+ "pages_skimmed": 38,
+ "figures_total": 16,
+ "figures_inspected": [
+  "Section 7.4 ranking tables, 11 language pairs, pages 15 and 16 (layout text extraction; columns aligned and legible, not viewed as images)",
+  "Table 7 (page 13, text extraction, caption and numbers only)",
+  "Table 8 (page 13, text extraction, caption only)",
+  "Figure 3 (page 13, caption only)"
+ ],
+ "figures_total_note": "Numbered captions found by text search: Tables 1 to 11 and Figures 1 to 5. The Section 7.4 ranking tables carry no numbered caption and are not in this count.",
+ "code": {
+  "repo": "https://github.com/wmt-conference/wmt24-news-systems",
+  "commit": "fabe1f81d65449b3e3f9f8d37da280fa6cf3650a",
+  "license": "none found",
+  "files_read": [
+   {
+    "path": "humeval/calculate_clusters.py",
+    "lines": 155
+   },
+   {
+    "path": "humeval/tools.py",
+    "lines": 330
+   },
+   {
+    "path": "humeval/requirements.txt",
+    "lines": 5
+   },
+   {
+    "path": "README.md",
+    "lines": 60
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "humeval/tables.py",
+   "reason": "LaTeX table generation only, not on the score and cluster path"
+  },
+  {
+   "path": "humeval/tools.py lines 331 to 436",
+   "reason": "remainder of get_clusters and LaTeX helpers not yet read; read before reimplementing clusters"
+  },
+  {
+   "path": "Sections 2 to 5, 8 and Appendices",
+   "reason": "test data, submissions, automatic metrics, test suites and extended tables are not the reproduced result; skimmed"
+  }
+ ],
+ "open_questions": [
+  "Does the released ESA data reproduce the Section 7.4 human scores to one decimal for all 11 language pairs?",
+  "weighted_wilcoxon_signed_rank_test passes two-sided per-domain p-values into a one-sided Stouffer combination (z = Phi^-1(1-p), p = 1-Phi(Z)); is that intended, and how much would a consistent combination change the clusters?",
+  "Section 7.3 says references are in the winning cluster for 8 language pairs, the Introduction says 7 of 11; which count does the released data give?",
+  "attach_resources reads ../txt (sources, documents, system outputs), which the sparse checkout has not fetched; how large is txt/?"
+ ]
+}

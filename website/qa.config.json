@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-024-explorer"],
+  "steps": [
+    {"name": "choose en-de", "actions": [{"select": ["#lp", "en-de"]}], "expect": [{"text": ["#lp-summary", "^en-de: 19 systems, 171 system pairs, 20 change"]}]},
+    {"name": "show all pairs", "actions": [{"click": "#only-all"}], "expect": [{"count": ["#pairs li", 171]}]},
+    {"name": "inspect a pair", "actions": [{"click": "#only-changed"}, {"click": "#pairs li:nth-child(2) button"}], "expect": [{"text": ["#verdict", "The two steps disagree"]}, {"visible": "#case .compare"}]},
+    {"name": "open methods", "actions": [{"click": ".more details:first-of-type summary"}], "expect": [{"visible": ".more details:first-of-type p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

@@ -1,0 +1,157 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 9 held-out WMT24 language pairs, 85 of 808 system pairs change significance at 0.05 when the Stouffer step is made direction-aware.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/flips",
+    "results/run-1/summary.json#/pairs",
+    "results/run-1/summary.json#/used"
+   ],
+   "display_values": [
+    "9",
+    "85",
+    "808",
+    "0.05"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Flip share 0.105, cluster bootstrap 95% interval 0.066 to 0.147 (2000 resamples over language pairs).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/flip_rate",
+    "results/run-1/summary.json#/flip_rate_ci95",
+    "results/run-1/summary.json#/n_boot"
+   ],
+   "display_values": [
+    "0.105",
+    "95%",
+    "0.066",
+    "0.147",
+    "2000"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The lower bound is above the preregistered 2% margin, so the protocol decision is supported.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/decision",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "2%"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "63 pairs lose significance under the signed step, and 63 of 63 have domains that disagree in direction.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/lost",
+    "results/run-1/summary.json#/lost_discordant"
+   ],
+   "display_values": [
+    "63",
+    "63 of 63"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "22 pairs gain significance under the signed step; 4 of those 22 are direction-concordant.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/gained",
+    "results/run-1/per_lp.json"
+   ],
+   "display_values": [
+    "22",
+    "4"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Clusters over the 9 pairs: 57 under the released step, 46 under the signed step.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/clusters_released",
+    "results/run-1/summary.json#/clusters_signed"
+   ],
+   "display_values": [
+    "9",
+    "57",
+    "46"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Our reimplementation of the released step matched Section 7.4 on the development slice for 26 of 26 scores and 26 of 26 rank ranges.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline-dev.json",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "7.4",
+    "26 of 26"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A pooled two-sided Wilcoxon test differs from the released step on 94 of 808 pairs; this compares pair decisions, not cluster boundaries.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/run-1/summary.json#/pooled_vs_released_flips"
+   ],
+   "display_values": [
+    "94",
+    "808"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A separate validator recomputed the counts, share, interval and decision: 93 of 93 checks passed and 8 of 8 planted corruptions were rejected.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-run-1-validation.json#/passed"
+   ],
+   "display_values": [
+    "93 of 93",
+    "8 of 8"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun reproduced the per-pair results byte for byte, with 0 differences on every summary field except runtime.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json"
+   ],
+   "display_values": [
+    "0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "This is a difference in setup: the released step feeds two-sided p-values into a one-sided Stouffer formula; the signed variant uses one-sided p-values in a fixed direction.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "GAP.md",
+    "tests/test_wmtrank.py"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C12",
+   "text": "Cluster boundaries were not compared with the paper's printed tables, and the per-domain Wilcoxon step was not independently recomputed.",
+   "label": "unrun",
+   "evidence": [
+    "results/extension-run-1-validation.json#/not_validated",
+    "FINDINGS.md"
+   ],
+   "display_values": []
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/run-1/per_lp.json": "266a2dc0c675f4c810f7a575dd98ad22690dbf35d484e3ec9fb8b2e9a50651bf",
+  "results/run-1/summary.json": "85505255d2a90146378614c1b9b39520c290cc576403b9c0895a2d32c1b14959",
+  "PROTOCOL.md": "daf0dc81fdf229144aa7fc81a5b2b262a4272a9f6d94961d4f87b610dfd8b87a",
+  "FEASIBILITY.md": "b0ba0aa81dfb68dc5b31f17d2435a0cb85b8cb7531095c268c36941c861f3f95"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "cohort is the nine protocol pairs",
+   "ok": true,
+   "detail": "['en-cs', 'en-de', 'en-hi', 'en-is', 'en-ja', 'en-ru', 'en-uk', 'en-zh', 'ja-zh']"
+  },
+  {
+   "name": "no development pair in cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "used list matches non-skipped pairs",
+   "ok": true,
+   "detail": "9 of 9 used"
+  },
+  {
+   "name": "en-cs: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-cs: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "120 pairs, 16 systems"
+  },
+  {
+   "name": "en-cs: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-cs: pair count equals protocol table",
+   "ok": true,
+   "detail": "120 vs 120"
+  },
+  {
+   "name": "en-cs: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-cs: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-cs: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-cs: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-de: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-de: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "171 pairs, 19 systems"
+  },
+  {
+   "name": "en-de: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-de: pair count equals protocol table",
+   "ok": true,
+   "detail": "171 vs 171"
+  },
+  {
+   "name": "en-de: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-de: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-de: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-de: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-hi: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-hi: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "55 pairs, 11 systems"
+  },
+  {
+   "name": "en-hi: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-hi: pair count equals protocol table",
+   "ok": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "name": "en-hi: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-hi: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-hi: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-hi: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-is: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-is: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "55 pairs, 11 systems"
+  },
+  {
+   "name": "en-is: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-is: pair count equals protocol table",
+   "ok": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "name": "en-is: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-is: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-is: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-is: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ja: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ja: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "78 pairs, 13 systems"
+  },
+  {
+   "name": "en-ja: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ja: pair count equals protocol table",
+   "ok": true,
+   "detail": "78 vs 78"
+  },
+  {
+   "name": "en-ja: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-ja: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-ja: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ja: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ru: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ru: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "91 pairs, 14 systems"
+  },
+  {
+   "name": "en-ru: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ru: pair count equals protocol table",
+   "ok": true,
+   "detail": "91 vs 91"
+  },
+  {
+   "name": "en-ru: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-ru: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-ru: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-ru: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-uk: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-uk: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "55 pairs, 11 systems"
+  },
+  {
+   "name": "en-uk: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-uk: pair count equals protocol table",
+   "ok": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "name": "en-uk: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-uk: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-uk: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-uk: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-zh: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-zh: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "78 pairs, 13 systems"
+  },
+  {
+   "name": "en-zh: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-zh: pair count equals protocol table",
+   "ok": true,
+   "detail": "78 vs 78"
+  },
+  {
+   "name": "en-zh: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "en-zh: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "en-zh: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "en-zh: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ja-zh: pair list is canonical order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ja-zh: pairs are exactly all unordered system pairs",
+   "ok": true,
+   "detail": "105 pairs, 15 systems"
+  },
+  {
+   "name": "ja-zh: n_systems identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ja-zh: pair count equals protocol table",
+   "ok": true,
+   "detail": "105 vs 105"
+  },
+  {
+   "name": "ja-zh: stored significance labels match p at 0.05",
+   "ok": true,
+   "detail": "0 mismatched"
+  },
+  {
+   "name": "ja-zh: all counts recomputed",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "ja-zh: flips identity lost + gained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ja-zh: cluster counts in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "total pairs",
+   "ok": true,
+   "detail": "808"
+  },
+  {
+   "name": "total flips",
+   "ok": true,
+   "detail": "85"
+  },
+  {
+   "name": "primary endpoint flip share",
+   "ok": true,
+   "detail": "0.1051980198019802"
+  },
+  {
+   "name": "bootstrap interval",
+   "ok": true,
+   "detail": "[0.06574923547400612, 0.14680458382604125]"
+  },
+  {
+   "name": "decision rule",
+   "ok": true,
+   "detail": "supported"
+  },
+  {
+   "name": "lost and lost discordant",
+   "ok": true,
+   "detail": "63, 63"
+  },
+  {
+   "name": "mechanism rule",
+   "ok": true,
+   "detail": "consistent"
+  },
+  {
+   "name": "gained",
+   "ok": true,
+   "detail": "22"
+  },
+  {
+   "name": "cluster totals",
+   "ok": true,
+   "detail": "57 vs 46"
+  },
+  {
+   "name": "seed and resamples",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sha256 humeval/esa_generalMT2024_wave0.csv",
+   "ok": true,
+   "detail": "00a350f72e95"
+  },
+  {
+   "name": "sha256 humeval/esa_generalMT2024_wave1.csv",
+   "ok": true,
+   "detail": "7e820667be12"
+  },
+  {
+   "name": "sha256 humeval/esa_generalMT2024_wave2.csv",
+   "ok": true,
+   "detail": "195b00fc3c72"
+  },
+  {
+   "name": "sha256 humeval/esa_generalMT2024_wave3.csv",
+   "ok": true,
+   "detail": "70c8ff2df883"
+  },
+  {
+   "name": "sha256 humeval/mqm_generalMT2024_ende.tsv",
+   "ok": true,
+   "detail": "4db583da8fa1"
+  },
+  {
+   "name": "sha256 humeval/mqm_generalMT2024_jazh.tsv",
+   "ok": true,
+   "detail": "fb795e19883c"
+  },
+  {
+   "name": "sha256 txt/documents/ja-zh.docs",
+   "ok": true,
+   "detail": "23cfbd979c4d"
+  },
+  {
+   "name": "sha256 txt/documents/en-*.docs (8 cohort files)",
+   "ok": true,
+   "detail": "8 files"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two pairs in en-de",
+   "rejected": true
+  },
+  {
+   "name": "score change: one released p in en-zh moved above 0.05 with its label",
+   "rejected": true
+  },
+  {
+   "name": "score change: one signed p in en-ru moved, label untouched",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one en-ja pair",
+   "rejected": true
+  },
+  {
+   "name": "membership change: en-is records replaced by en-hi",
+   "rejected": true
+  },
+  {
+   "name": "label flip: lost pair in en-cs relabelled concordant",
+   "rejected": true
+  },
+  {
+   "name": "interval lower bound shifted by 1e-6",
+   "rejected": true
+  },
+  {
+   "name": "headline flip count lowered by 1",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.1051980198019802,
+  "flips": 85,
+  "pairs": 808,
+  "ci95": [
+   0.06574923547400612,
+   0.14680458382604125
+  ],
+  "decision": "supported",
+  "lost": 63,
+  "lost_discordant": 63,
+  "mechanism": "consistent",
+  "gained": 22
+ },
+ "not_validated": [
+  "per-domain Wilcoxon p-values and Stouffer combination (not recomputed from raw judgements)",
+  "cluster boundaries (only range and totals checked)",
+  "pooled_vs_released_flips (pooled p-values are not in the raw outputs)"
+ ]
+}

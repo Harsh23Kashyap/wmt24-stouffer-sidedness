@@ -1,0 +1,43 @@
+{
+ "label": "actual local execution",
+ "cohort": [
+  "en-cs",
+  "en-de",
+  "en-hi",
+  "en-is",
+  "en-ja",
+  "en-ru",
+  "en-uk",
+  "en-zh",
+  "ja-zh"
+ ],
+ "used": [
+  "en-cs",
+  "en-de",
+  "en-hi",
+  "en-is",
+  "en-ja",
+  "en-ru",
+  "en-uk",
+  "en-zh",
+  "ja-zh"
+ ],
+ "pairs": 808,
+ "flips": 85,
+ "flip_rate": 0.1051980198019802,
+ "flip_rate_ci95": [
+  0.06574923547400612,
+  0.14680458382604125
+ ],
+ "decision": "supported",
+ "lost": 63,
+ "lost_discordant": 63,
+ "mechanism": "consistent",
+ "gained": 22,
+ "clusters_released": 57,
+ "clusters_signed": 46,
+ "pooled_vs_released_flips": 94,
+ "seed": 20261201,
+ "n_boot": 2000,
+ "seconds": 46.7
+}

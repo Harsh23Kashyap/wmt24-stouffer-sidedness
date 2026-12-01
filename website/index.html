@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>How the WMT24 human ranking separates two systems</title>
+  <meta name="description" content="An independent replay of the significance step in the WMT24 General MT human ranking, with a pair explorer.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <header class="hero">
+      <div class="hero-text">
+        <p class="kicker">Independent study of Kocmi et al. 2024, Findings of the WMT24 General MT Shared Task</p>
+        <h1>How does the WMT24 human ranking decide that two systems differ?</h1>
+        <p class="lede">The paper ranks the translation systems of each language pair by human scores and groups them into clusters. Two systems land in different clusters when a significance test at 0.05 separates them. The test runs a Wilcoxon signed-rank test in each text domain and combines the domain p-values with Stouffer's method.</p>
+        <section class="first-result" aria-labelledby="h-first">
+          <h2 id="h-first">What we reproduced, on the development slice</h2>
+          <p>Our own reimplementation, run on the released human judgements for cs-uk and en-es, printed the same score as Section 7.4 for 26 of 26 systems and the same rank range for 26 of 26. <span class="label">released-output replay, claim C7</span></p>
+        </section>
+        <p class="actions"><a class="action" href="#explorer">Inspect a system pair</a></p>
+      </div>
+      <aside class="hero-example" aria-labelledby="h-example">
+        <h2 id="h-example">One saved pair from our run</h2>
+        <div id="example" class="example"></div>
+        <p class="note">A claret rule between two rows means the test separates the two systems at 0.05. Data: results/run-1, checked by the separate validator.</p>
+      </aside>
+    </header>
+
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The file data.json was missing, unreadable or in an unexpected shape, so nothing below is shown.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <section class="paper" aria-labelledby="h-paper">
+      <h2 id="h-paper">The paper: the WMT24 General MT human ranking</h2>
+      <div class="cols">
+        <div>
+          <h3>What it set out to do</h3>
+          <p>Rank the machine translation systems submitted to WMT24 by human judgement, one table per language pair, and mark which systems cannot be told apart. Each system gets a macro-average of its segment scores over the text domains of that language pair.</p>
+        </div>
+        <div>
+          <h3>Its method in plain terms</h3>
+          <p>For every pair of systems, a Wilcoxon signed-rank test compares their scores on the same segments, once per domain. The domain p-values are combined into one with Stouffer's Z. A system's rank range runs from its losses plus one to the number of systems minus its wins. The paper states that this gives almost the same clusters as one Wilcoxon test over all segments.</p>
+        </div>
+        <div>
+          <h3>What we reproduced, and how close</h3>
+          <p>We wrote our own code from the paper and a reading of the released scripts (they carry no license, so nothing was copied). On the development slice, cs-uk and en-es, it matched Section 7.4 for 26 of 26 one-decimal scores and 26 of 26 rank ranges. Cluster boundaries were not compared with the printed tables. <span class="label">released-output replay, C7</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="study" aria-labelledby="h-study">
+      <h2 id="h-study">Our study: a direction-aware Stouffer step, on 9 held-out language pairs</h2>
+      <p class="measure">This is a difference in setup, not a claim that the official ranking is wrong. The released step feeds two-sided p-values into a one-sided Stouffer formula; the signed variant uses one-sided p-values in a fixed direction. We ran both on the same released judgements. <span class="label">authored diagnostic, C11</span></p>
+
+      <div class="study-grid">
+        <div>
+          <h3>Result on the 9 held-out language pairs</h3>
+          <p>On 9 held-out language pairs, 85 of 808 system pairs change significance at 0.05 when the Stouffer step is made direction-aware. The flip share is 0.105, with a cluster bootstrap 95% interval of 0.066 to 0.147 (2000 resamples over language pairs). The lower bound is above the preregistered 2% margin, so the protocol decision is supported. <span class="label">actual local execution, C1 to C3</span></p>
+          <h3>Which pairs change, on the same 9 language pairs</h3>
+          <p>63 pairs lose significance under the signed step, and 63 of 63 have domains that disagree in direction. 22 pairs gain significance; 4 of those 22 are direction-concordant. Clusters over the 9 pairs: 57 under the released step, 46 under the signed step. <span class="label">actual local execution, C4 to C6</span></p>
+        </div>
+        <figure class="chart" aria-labelledby="chart-cap">
+          <svg viewBox="0 0 480 150" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">Flip share with its 95% interval against the 2% margin</title>
+            <desc id="chart-desc">Measured share of system pairs whose significance changes: 0.105, interval 0.066 to 0.147, on 9 language pairs. The preregistered margin of 2% sits to the left of the whole interval.</desc>
+            <line class="axis" x1="20" y1="100" x2="460" y2="100"/>
+            <line class="tick" x1="20" y1="96" x2="20" y2="104"/>
+            <text class="tl" x="20" y="124" text-anchor="middle">0</text>
+            <line class="margin" x1="64" y1="30" x2="64" y2="100"/>
+            <text class="tl" x="64" y="124" text-anchor="middle">2%</text>
+            <text class="ann" x="70" y="40">preregistered margin</text>
+            <line class="ci" x1="165" y1="72" x2="343" y2="72"/>
+            <line class="ci" x1="165" y1="64" x2="165" y2="80"/>
+            <line class="ci" x1="343" y1="64" x2="343" y2="80"/>
+            <circle class="pt" cx="251" cy="72" r="6"/>
+            <text class="tl" x="165" y="124" text-anchor="middle">0.066</text>
+            <text class="tl strong" x="251" y="124" text-anchor="middle">0.105</text>
+            <text class="tl" x="343" y="124" text-anchor="middle">0.147</text>
+          </svg>
+          <figcaption id="chart-cap">Share of the 808 system pairs whose decision at 0.05 changes, 95% cluster bootstrap interval over the 9 language pairs. Axis in share of pairs, drawn to scale.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Checks on our run</h3>
+      <p class="measure">A separate validator recomputed the counts, share, interval and decision: 93 of 93 checks passed and 8 of 8 planted corruptions were rejected. A clean rerun reproduced the per-pair results byte for byte, with 0 differences on every summary field except runtime. <span class="label">separately implemented local validation, C9; clean rerun, C10</span></p>
+      <h3>Control on the same 9 language pairs: one pooled Wilcoxon test</h3>
+      <p class="measure">A pooled two-sided Wilcoxon test differs from the released step on 94 of 808 pairs. This compares pair decisions, not cluster boundaries, so it does not test the paper's sentence about clusters directly. <span class="label">actual local execution, C8</span></p>
+      <h3>Limits of our study</h3>
+      <p class="measure">Cluster boundaries were not compared with the paper's printed tables, and the per-domain Wilcoxon step was not independently recomputed. The signed step is our choice of a direction-aware combination, not the only valid one, and the paper pages we read do not say which behaviour was intended. <span class="label">unrun, C12</span></p>
+    </section>
+
+    <section id="explorer" class="explorer" aria-labelledby="h-explorer" tabindex="-1">
+      <h2 id="h-explorer">Pair explorer: our run on the 9 held-out language pairs</h2>
+      <p class="measure">Pick a language pair and a system pair to see both decisions side by side. Values come from results/run-1/per_lp.json, the file the separate validator checked; p-values are shown to three significant digits.</p>
+      <div id="app" hidden></div>
+    </section>
+
+    <section class="more" aria-labelledby="h-more">
+      <h2 id="h-more">Details</h2>
+      <details>
+        <summary>Methods: the two combination steps</summary>
+        <p>Released step: each domain gives a two-sided Wilcoxon p-value; each is turned into z with the inverse normal of one minus p, the z values are summed and divided by the square root of the number of domains, and the combined p is one minus the normal of that sum. Direction is not part of the input, so domains that favour opposite systems can still add up to a small p.</p>
+        <p>Signed step: each domain gives a one-sided p-value in a fixed direction (first system better), the same Stouffer sum is formed, and the combined test is two-sided. Domains that disagree cancel. Code: src/wmtrank.py, sealed before the run with PROTOCOL.md.</p>
+      </details>
+      <details>
+        <summary>Evidence and claim ids</summary>
+        <p>Every number in the text above comes from claims.json, ids C1 to C12, each with an evidence pointer into results/. The explorer reads data.json, built from results/run-1/per_lp.json only after the validation record passed and the file hash matched; build/check_projection.py compares every projected field back.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <p>Paper: Kocmi et al., Findings of the WMT24 General Machine Translation Shared Task, ACL Anthology, doi 10.18653/v1/2024.wmt-1.1. Data: the released human judgements and domain labels in the wmt24-news-systems repository. That repository has no license file, so its code stays private and our code is a reimplementation. Design audit list: Unslop by Damir Sokolovsky, CC BY 4.0.</p>
+      </details>
+      <details>
+        <summary>What the explorer does and does not show</summary>
+        <p>It shows, per system pair, the combined p-value under each step, the decision at 0.05, whether the per-domain mean differences point the same way, and the number of domains. It does not show the per-domain p-values or the segment scores, and it does not redraw full cluster tables.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Findings of the WMT24 General Machine Translation Shared Task; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

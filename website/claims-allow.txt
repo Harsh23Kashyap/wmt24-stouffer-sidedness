@@ -1,0 +1,4 @@
+# Structural numbers that are not results: the paper year, the DOI prefix and the CC BY license version.
+2024
+10.18653
+4.0

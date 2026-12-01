@@ -1,0 +1,19 @@
+{
+ "passed": true,
+ "checks": "93 of 93",
+ "corruptions_rejected": "8 of 8",
+ "recomputed": {
+  "primary_endpoint": 0.1051980198019802,
+  "flips": 85,
+  "pairs": 808,
+  "ci95": [
+   0.06574923547400612,
+   0.14680458382604125
+  ],
+  "decision": "supported",
+  "lost": 63,
+  "lost_discordant": 63,
+  "mechanism": "consistent",
+  "gained": 22
+ }
+}

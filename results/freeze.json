@@ -1,0 +1,14 @@
+{
+ "label": "amendment-1",
+ "sealed_at": "2026-12-01T14:39:16+0530",
+ "files": {
+  "AMENDMENT-1.md": "d93ce36b9aa5825707a67386db586211ecef78496b3c14aa192c51c30d99e811",
+  "PROTOCOL.md": "daf0dc81fdf229144aa7fc81a5b2b262a4272a9f6d94961d4f87b610dfd8b87a",
+  "environment/pyproject.toml": "e6eb1d9b56ceaea20bc533d99ffe70e4b2b0b9573f864563abfd37f4b9f5052e",
+  "environment/uv.lock": "019794247dc93b45a75716c05a666bc9a0f9fa6f1c0758d73f06051c5cf13910",
+  "scripts/run_extension.py": "2c9d511339506365410c9eebe926c28d3dba8feef709bbc06a7d16dd8dfbf9ce",
+  "src/compare.py": "2cfe01bb2bdeb53a4f1fdca49fd30d60f7552f40c6321a47ed6d94c0677c572c",
+  "src/wmtrank.py": "bcb13f7e12d6f3a4c44020bdb2eb4cdc650d020f8caf321a9211cc6907a7089d",
+  "tests/test_wmtrank.py": "c1cc1a2654b3e0dea7f0fef6308958119c499026dd6bc5caf056980508e528d3"
+ }
+}

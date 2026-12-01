@@ -1,0 +1,16 @@
+{
+ "source": "Kocmi et al. 2024, Findings of WMT24 General MT, Section 7.4, page 15 (Czech to Ukrainian and English to Spanish tables)",
+ "cs-uk": [
+  ["Claude-3.5", 93.0, [1, 2]], ["HUMAN-A", 92.7, [2, 2]], ["Gemini-1.5-Pro", 92.6, [3, 3]],
+  ["Unbabel-Tower70B", 92.2, [3, 4]], ["IOL-Research", 90.2, [5, 5]], ["CommandR-plus", 89.7, [6, 7]],
+  ["ONLINE-W", 88.7, [6, 8]], ["GPT-4", 88.6, [7, 9]], ["IKUN", 87.1, [8, 9]],
+  ["Aya23", 86.6, [10, 10]], ["CUNI-Transformer", 85.3, [11, 11]], ["IKUN-C", 82.6, [12, 12]]
+ ],
+ "en-es": [
+  ["HUMAN-A", 95.3, [1, 1]], ["Dubformer", 93.4, [2, 2]], ["GPT-4", 91.9, [3, 4]],
+  ["IOL-Research", 91.4, [4, 7]], ["Mistral-Large", 89.3, [5, 8]], ["Unbabel-Tower70B", 88.9, [5, 9]],
+  ["Claude-3.5", 88.8, [3, 8]], ["Gemini-1.5-Pro", 88.8, [5, 8]], ["CommandR-plus", 88.3, [7, 9]],
+  ["Llama3-70B", 87.2, [9, 10]], ["ONLINE-B", 85.6, [11, 11]], ["IKUN", 84.7, [12, 13]],
+  ["IKUN-C", 80.4, [12, 13]], ["MSLC", 63.9, [14, 14]]
+ ]
+}

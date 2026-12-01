@@ -1,0 +1,24 @@
+{
+ "label": "actual local execution",
+ "amendment": "AMENDMENT-1.md",
+ "run": "results/amendment-1",
+ "command": "cd toolkit && python3 -m prt heavy -- projects/study-024/environment/.venv/bin/python -B projects/study-024/scripts/run_extension.py amendment-1",
+ "exit_code": 0,
+ "log": "results/logs/amendment-1.log",
+ "seal_check": "PASS (results/freeze.json, label amendment-1)",
+ "per_lp_sha256": {
+  "run-1": "266a2dc0c675f4c810f7a575dd98ad22690dbf35d484e3ec9fb8b2e9a50651bf",
+  "amendment-1": "266a2dc0c675f4c810f7a575dd98ad22690dbf35d484e3ec9fb8b2e9a50651bf"
+ },
+ "per_lp_identical": true,
+ "summary_differences_excluding_seconds": [],
+ "validator": {
+  "command": "environment/.venv/bin/python -B validate/validate_extension.py amendment-1",
+  "exit_code": 0,
+  "log": "results/logs/amendment-1-validate.log",
+  "checks": "93 of 93",
+  "corruptions_rejected": "8 of 8"
+ },
+ "unit_tests": "13 passed (environment/.venv, amended tests/test_wmtrank.py)",
+ "matched": true
+}

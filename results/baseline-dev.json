@@ -1,0 +1,415 @@
+{
+ "label": "released-output replay",
+ "lps": [
+  "cs-uk",
+  "en-es"
+ ],
+ "rows": [
+  {
+   "lp": "cs-uk",
+   "system": "Claude-3.5",
+   "reported_score": 93.0,
+   "reported_rank": [
+    1,
+    2
+   ],
+   "ours_score": 93.0092,
+   "ours_rank": [
+    1,
+    2
+   ],
+   "ours_cluster": 1
+  },
+  {
+   "lp": "cs-uk",
+   "system": "HUMAN-A",
+   "reported_score": 92.7,
+   "reported_rank": [
+    2,
+    2
+   ],
+   "ours_score": 92.7201,
+   "ours_rank": [
+    2,
+    2
+   ],
+   "ours_cluster": 1
+  },
+  {
+   "lp": "cs-uk",
+   "system": "Gemini-1.5-Pro",
+   "reported_score": 92.6,
+   "reported_rank": [
+    3,
+    3
+   ],
+   "ours_score": 92.6486,
+   "ours_rank": [
+    3,
+    3
+   ],
+   "ours_cluster": 1
+  },
+  {
+   "lp": "cs-uk",
+   "system": "Unbabel-Tower70B",
+   "reported_score": 92.2,
+   "reported_rank": [
+    3,
+    4
+   ],
+   "ours_score": 92.203,
+   "ours_rank": [
+    3,
+    4
+   ],
+   "ours_cluster": 1
+  },
+  {
+   "lp": "cs-uk",
+   "system": "IOL-Research",
+   "reported_score": 90.2,
+   "reported_rank": [
+    5,
+    5
+   ],
+   "ours_score": 90.2004,
+   "ours_rank": [
+    5,
+    5
+   ],
+   "ours_cluster": 2
+  },
+  {
+   "lp": "cs-uk",
+   "system": "CommandR-plus",
+   "reported_score": 89.7,
+   "reported_rank": [
+    6,
+    7
+   ],
+   "ours_score": 89.6829,
+   "ours_rank": [
+    6,
+    7
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "cs-uk",
+   "system": "ONLINE-W",
+   "reported_score": 88.7,
+   "reported_rank": [
+    6,
+    8
+   ],
+   "ours_score": 88.6949,
+   "ours_rank": [
+    6,
+    8
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "cs-uk",
+   "system": "GPT-4",
+   "reported_score": 88.6,
+   "reported_rank": [
+    7,
+    9
+   ],
+   "ours_score": 88.5598,
+   "ours_rank": [
+    7,
+    9
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "cs-uk",
+   "system": "IKUN",
+   "reported_score": 87.1,
+   "reported_rank": [
+    8,
+    9
+   ],
+   "ours_score": 87.1355,
+   "ours_rank": [
+    8,
+    9
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "cs-uk",
+   "system": "Aya23",
+   "reported_score": 86.6,
+   "reported_rank": [
+    10,
+    10
+   ],
+   "ours_score": 86.574,
+   "ours_rank": [
+    10,
+    10
+   ],
+   "ours_cluster": 4
+  },
+  {
+   "lp": "cs-uk",
+   "system": "CUNI-Transformer",
+   "reported_score": 85.3,
+   "reported_rank": [
+    11,
+    11
+   ],
+   "ours_score": 85.3029,
+   "ours_rank": [
+    11,
+    11
+   ],
+   "ours_cluster": 5
+  },
+  {
+   "lp": "cs-uk",
+   "system": "IKUN-C",
+   "reported_score": 82.6,
+   "reported_rank": [
+    12,
+    12
+   ],
+   "ours_score": 82.5951,
+   "ours_rank": [
+    12,
+    12
+   ],
+   "ours_cluster": 6
+  },
+  {
+   "lp": "cs-uk",
+   "systems_not_in_table": [],
+   "n_systems_ours": 12
+  },
+  {
+   "lp": "en-es",
+   "system": "HUMAN-A",
+   "reported_score": 95.3,
+   "reported_rank": [
+    1,
+    1
+   ],
+   "ours_score": 95.2536,
+   "ours_rank": [
+    1,
+    1
+   ],
+   "ours_cluster": 1
+  },
+  {
+   "lp": "en-es",
+   "system": "Dubformer",
+   "reported_score": 93.4,
+   "reported_rank": [
+    2,
+    2
+   ],
+   "ours_score": 93.4027,
+   "ours_rank": [
+    2,
+    2
+   ],
+   "ours_cluster": 2
+  },
+  {
+   "lp": "en-es",
+   "system": "GPT-4",
+   "reported_score": 91.9,
+   "reported_rank": [
+    3,
+    4
+   ],
+   "ours_score": 91.9271,
+   "ours_rank": [
+    3,
+    4
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "IOL-Research",
+   "reported_score": 91.4,
+   "reported_rank": [
+    4,
+    7
+   ],
+   "ours_score": 91.4457,
+   "ours_rank": [
+    4,
+    7
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "Mistral-Large",
+   "reported_score": 89.3,
+   "reported_rank": [
+    5,
+    8
+   ],
+   "ours_score": 89.2715,
+   "ours_rank": [
+    5,
+    8
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "Unbabel-Tower70B",
+   "reported_score": 88.9,
+   "reported_rank": [
+    5,
+    9
+   ],
+   "ours_score": 88.9071,
+   "ours_rank": [
+    5,
+    9
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "Claude-3.5",
+   "reported_score": 88.8,
+   "reported_rank": [
+    3,
+    8
+   ],
+   "ours_score": 88.7802,
+   "ours_rank": [
+    3,
+    8
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "Gemini-1.5-Pro",
+   "reported_score": 88.8,
+   "reported_rank": [
+    5,
+    8
+   ],
+   "ours_score": 88.7761,
+   "ours_rank": [
+    5,
+    8
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "CommandR-plus",
+   "reported_score": 88.3,
+   "reported_rank": [
+    7,
+    9
+   ],
+   "ours_score": 88.2843,
+   "ours_rank": [
+    7,
+    9
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "Llama3-70B",
+   "reported_score": 87.2,
+   "reported_rank": [
+    9,
+    10
+   ],
+   "ours_score": 87.1613,
+   "ours_rank": [
+    9,
+    10
+   ],
+   "ours_cluster": 3
+  },
+  {
+   "lp": "en-es",
+   "system": "ONLINE-B",
+   "reported_score": 85.6,
+   "reported_rank": [
+    11,
+    11
+   ],
+   "ours_score": 85.571,
+   "ours_rank": [
+    11,
+    11
+   ],
+   "ours_cluster": 4
+  },
+  {
+   "lp": "en-es",
+   "system": "IKUN",
+   "reported_score": 84.7,
+   "reported_rank": [
+    12,
+    13
+   ],
+   "ours_score": 84.7402,
+   "ours_rank": [
+    12,
+    13
+   ],
+   "ours_cluster": 5
+  },
+  {
+   "lp": "en-es",
+   "system": "IKUN-C",
+   "reported_score": 80.4,
+   "reported_rank": [
+    12,
+    13
+   ],
+   "ours_score": 80.3574,
+   "ours_rank": [
+    12,
+    13
+   ],
+   "ours_cluster": 5
+  },
+  {
+   "lp": "en-es",
+   "system": "MSLC",
+   "reported_score": 63.9,
+   "reported_rank": [
+    14,
+    14
+   ],
+   "ours_score": 63.9195,
+   "ours_rank": [
+    14,
+    14
+   ],
+   "ours_cluster": 6
+  },
+  {
+   "lp": "en-es",
+   "systems_not_in_table": [],
+   "n_systems_ours": 14
+  }
+ ],
+ "score_match": 26,
+ "rank_match": 26,
+ "total_rows": 26,
+ "max_abs_score_diff_rounded": 0.0,
+ "within_tolerance": true,
+ "seconds": 6.97
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "study-024",
+ "institution": "Johns Hopkins University",
+ "area": "machine translation evaluation: human ranking significance",
+ "accent": "#6a053b",
+ "type_pairing": "Hoefler Text headings / Avenir Next text / SF Mono p-values",
+ "archetype": "ranking-table split: question and paper result beside a cluster-ruled ranking excerpt, study and pair explorer below",
+ "signature": "cluster rule: a short claret line drawn wherever a significance decision separates two systems, the way WMT ranking tables rule off clusters"
+}
