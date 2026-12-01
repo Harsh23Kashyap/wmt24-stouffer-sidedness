@@ -1,6 +1,5 @@
 # Paper selection
 
-Checked 2026-12-01. Quick depth: Harsh asked for at most 2 candidates and the first that passes the feasibility gate. No eligibility pre-screen file exists for this person (`tracker/eligibility/` has no Koehn or Hopkins entry), so nothing was inherited. No paper was named or offered by the professor.
 
 ## Candidate 1: Findings of the WMT24 General Machine Translation Shared Task: The LLM Era Is Here but MT Is Not Solved Yet
 
