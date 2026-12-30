@@ -51,6 +51,10 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .study-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 @media (max-width: 56rem) { .study-grid { grid-template-columns: minmax(0, 1fr); } }
 .measure { max-width: 68ch; }
+.paper-disclosure { margin: 24px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+.paper-disclosure > summary { cursor: pointer; display: flex; align-items: center; padding: 12px 0; font-family: var(--serif); font-size: 1.3125rem; }
+.paper-disclosure .paper h2 { margin-top: 16px; }
+.caveat { border-left: 3px solid var(--accent); padding: 8px 0 8px 16px; margin-top: 24px; }
 
 .chart { margin: 32px 0 0; background: var(--sheet); border: 1px solid var(--hair); border-radius: 6px; padding: 24px; }
 .chart svg { width: 100%; height: auto; display: block; }

@@ -9,7 +9,7 @@ Path lookups only. No method, seed, cohort, endpoint, margin, threshold or analy
 - scripts/run_extension.py lines 11 to 12 and 19 (sealed): the toolkit path is now `<root>/toolkit` and the default data path is `<root>/cache/repos/wmt24-news-systems`, where `<root>` is two folders above the package folder, computed from the file's own location. An optional environment variable `WMT24_REPO` overrides the data path.
 - tests/test_wmtrank.py line 11 (sealed): the toolkit path is computed the same way.
 - scripts/baseline_dev.py, scripts/dev_power.py and validate/validate_extension.py (not sealed): the same `REPO` lookup as run_extension.py.
-- With the layout `<root>/projects/study-024` and `<root>/toolkit` and `<root>/cache` beside it, both paths resolve to the same folders as the old absolute paths. In the batch ZIP (`packages/study-024`) the toolkit resolves to `../../toolkit`, the path the Codex steps already use.
+- With the layout `<root>/projects/study-024` and `<root>/toolkit` and `<root>/cache` beside it, both paths resolve to the same folders as the old absolute paths. In the batch ZIP (`packages/study-024`) the toolkit resolves to `../../toolkit`, matching the existing local workflow.
 
 ## What was kept
 

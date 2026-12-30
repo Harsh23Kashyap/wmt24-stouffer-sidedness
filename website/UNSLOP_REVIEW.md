@@ -1,6 +1,6 @@
 # Unslop review
 
-Audit list: Unslop signs.md by Damir Sokolovsky (CC BY 4.0, commit 620163e). Screens looked at as images: qa/screenshots/desktop-home.png, tablet-text-200.png and phone-text-250.png (3 of the 3 allowed), from the QA run before the last one.
+Initial audit dated 1 December 2026. Screens reviewed then: qa/screenshots/desktop-home.png, tablet-text-200.png and phone-text-250.png. The current screenshots and checks are documented below.
 
 ## Signs checked
 
@@ -19,7 +19,19 @@ Audit list: Unslop signs.md by Damir Sokolovsky (CC BY 4.0, commit 620163e). Scr
 - At 250% text on a phone, long system names (CUNI-DocTransformer) widened the page to 410px on a 390px viewport. Names now wrap anywhere; the probe and the QA overflow check both pass.
 - At 250% text the 40px headline squeezed to a few words per line. Headline and section sizes are now capped by viewport width.
 
-## Not checked
+## Not checked in the 1 December run
 
 - The fixed rows were not reopened as a screenshot (the 3-image budget was spent); the final QA run (40 of 40 checks) covers overflow, squeeze and axe but not visual alignment.
 - Right-to-left: not applicable, the site is English only.
+
+## 30 December 2026 refresh
+
+The default phone capture was 6,718px tall and included an old development-credit line that no longer appeared in the live HTML. I rebuilt the opening around the saved reproduction, moved the paper walkthrough behind a native disclosure, shortened repeated results prose and kept the interval, pair explorer and a direct limitation in the visible path. Validation and control details remain available under Methods and checks. The obsolete screen captures were replaced from the current build.
+
+At 390px, 768px and 1440px, the refreshed page rendered without horizontal overflow or console errors. At 250% text on 390px and 200% on 768px it remained within the viewport. Axe reported no WCAG A/AA violations at phone, tablet, desktop, dark mode, expanded details and selected-pair states. The paper and validation disclosures opened, the en-de selector and all-pairs filter returned 171 pairs, comparison changed the verdict, playback started and paused, and JSON export passed `tools/check_export.py`. Reduced-motion emulation hid playback. Keyboard Tab reached the skip link. A missing favicon caused one failed check; a small cluster-rule SVG was added and the complete pass then succeeded.
+
+Local Lighthouse lab scores were mobile performance 100, accessibility 100, best practices 100 and SEO 54. Desktop scores were 94, 100, 100 and 54. LCP was 1.4s and CLS 0.01 on both runs. Mobile TBT was 20ms and desktop TBT was 0ms. SEO reflects the retained `noindex`. These are local lab runs with no field data.
+
+The npm lockfile first failed `npm ci` because two optional Rollup platform packages were missing. A lockfile sync fixed the clean install. `npx vite build` and the saved-data projection check pass. `npm run build` remains blocked by a pre-existing mismatch between `PROTOCOL.md` and the saved extension-validation input hash. The scientific files and saved outputs were not changed to work around it. Python tests were not run to completion because the system Python lacks SciPy.
+
+No VoiceOver session or hosted performance measurement was made in this refresh. The website remains directly viewable at its public URL. Its `noindex` setting was left intact.

@@ -1,20 +1,22 @@
 # Sidedness of the Stouffer step in the WMT24 human ranking
 
-A reproduction and one measured extension of the human ranking in "Findings of the WMT24 General Machine Translation Shared Task" (Kocmi et al. 2024, https://doi.org/10.18653/v1/2024.wmt-1.1), Section 7.1, plus a small web page that lets a reader inspect every system pair.
+A reproduction and one measured extension of the human ranking in [Findings of the WMT24 General Machine Translation Shared Task](https://doi.org/10.18653/v1/2024.wmt-1.1), with a pair-by-pair results viewer.
+
+**[Open the website](https://harsh23kashyap.github.io/wmt24-stouffer-sidedness/)** · **[View the repository](https://github.com/Harsh23Kashyap/wmt24-stouffer-sidedness)**
 
 ## Question
 
-WMT24 ranks systems by running a Wilcoxon test per domain and combining the per-domain p-values with Stouffer's method. The per-domain p-values are two-sided; the Stouffer formula used treats its inputs as one-sided. How many pairwise significance decisions change if the combination is made direction-aware (one-sided p-values for a fixed direction, two-sided combined test)?
+WMT24 runs a Wilcoxon test in each domain, then combines those p-values with Stouffer's method. The per-domain tests are two-sided, while the combination treats its inputs as one-sided. I tested how pairwise decisions change when the combination keeps a fixed direction.
 
 ## Finding
 
-On 9 held-out language pairs (en-cs, en-de, en-hi, en-is, en-ja, en-ru, en-uk, en-zh, ja-zh; 9 of 9 used), 85 of 808 system pairs change significance at 0.05. Flip share 0.105, cluster bootstrap 95% interval 0.066 to 0.147 (2000 resamples over language pairs). The lower bound is above the preregistered 2% margin, so the protocol decision is "supported" (actual local execution).
+On 9 held-out language pairs (en-cs, en-de, en-hi, en-is, en-ja, en-ru, en-uk, en-zh, ja-zh), 85 of 808 system-pair decisions changed at 0.05. The share is 10.5%, with a cluster-bootstrap 95% interval of 6.6% to 14.7% (2,000 resamples over language pairs). The lower bound is above the preregistered 2% margin.
 
 - 63 pairs lose significance under the signed step; 63 of 63 have domains that disagree in direction.
 - 22 pairs gain significance; 4 of those 22 are direction-concordant.
 - Clusters over the 9 pairs: 57 under the released step, 46 under the signed step.
 
-We read this as a difference in setup. It does not show that the official ranking is wrong, and the pages read do not say which reading WMT intended.
+I read this as a difference in setup. It does not show that the official ranking is wrong. The paper does not say which sidedness was intended.
 
 ## Controls
 
@@ -23,7 +25,7 @@ We read this as a difference in setup. It does not show that the official rankin
 
 ## What the web page does
 
-The page in `website/` states the question and the reproduction first, then the study. Its pair explorer lets you pick a language pair and a system pair, compare the released and signed decisions with their p-values, and export the record as JSON. `website/tools/check_export.py` checks an exported file.
+The [website](https://harsh23kashyap.github.io/wmt24-stouffer-sidedness/) opens with the question and the main result. Its pair explorer lets you choose a language pair and system pair, compare both decisions and p-values, and export the record as JSON. `website/tools/check_export.py` checks the export.
 
 ## Install and run
 
@@ -68,6 +70,6 @@ Our code is MIT licensed (`LICENSE`). The WMT24 data repository has no license f
 
 ## Assistance and affiliation
 
-Built by Harsh Kashyap. Every number comes from the recorded runs in `results/`.
+I built the project. Every number comes from a recorded run in `results/`.
 
 An independent study of "Findings of the WMT24 General Machine Translation Shared Task"; not affiliated with or endorsed by its authors.

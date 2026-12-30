@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-30",
+  "releaseState": "local QA passed; publication pending",
+  "viewports": {
+    "phone": 390,
+    "tablet": 768,
+    "desktop": 1440
+  },
+  "defaultPhoneHeightCssPx": 4861,
+  "axe": {
+    "standard": "WCAG 2.0/2.1/2.2 A and AA",
+    "states": [
+      {
+        "name": "phone-default",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "desktop-default",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "desktop-dark",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "tablet-default",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "tablet-expanded",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "phone-expanded",
+        "passes": 30,
+        "violations": []
+      },
+      {
+        "name": "selected-pair",
+        "passes": 30,
+        "violations": []
+      }
+    ],
+    "totalViolations": 0
+  },
+  "interactions": [
+    {
+      "name": "default app ready",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390px no overflow",
+      "passed": true,
+      "detail": "390"
+    },
+    {
+      "name": "1440px no overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "paper disclosure opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "validation disclosure opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "language pair selection",
+      "passed": true,
+      "detail": "en-de: 19 systems, 171 system pairs, 20 change (7 lose and 13 gain significance under the signed step). Clusters: 4 released, 4 signed."
+    },
+    {
+      "name": "all pairs filter",
+      "passed": true,
+      "detail": "171"
+    },
+    {
+      "name": "pair decision shown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "playback starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "playback pauses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "export downloaded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skip link keyboard focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390px 250% text no overflow",
+      "passed": true,
+      "detail": "390"
+    },
+    {
+      "name": "768px 200% text no overflow",
+      "passed": true,
+      "detail": "768"
+    },
+    {
+      "name": "404 route renders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion hides playback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "performance": {
+    "mobile": {
+      "categories": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 54
+      },
+      "metrics": {
+        "largest-contentful-paint": "1.4\u00a0s",
+        "cumulative-layout-shift": "0.01",
+        "total-blocking-time": "20\u00a0ms"
+      },
+      "fieldData": "not available in this local lab run"
+    },
+    "desktop": {
+      "categories": {
+        "performance": 94,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 54
+      },
+      "metrics": {
+        "largest-contentful-paint": "1.4\u00a0s",
+        "cumulative-layout-shift": "0.01",
+        "total-blocking-time": "0\u00a0ms"
+      },
+      "fieldData": "not available in this local lab run"
+    }
+  },
+  "screenshots": [
+    "desktop-dark.png",
+    "desktop-expanded.png",
+    "desktop-home.png",
+    "phone-404-250.png",
+    "phone-expanded.png",
+    "phone-home.png",
+    "phone-text-250.png",
+    "step-choose-en-de.png",
+    "step-inspect-a-pair.png",
+    "step-open-methods.png",
+    "step-show-all-pairs.png",
+    "tablet-expanded.png",
+    "tablet-home.png",
+    "tablet-text-200.png"
+  ],
+  "limitations": [
+    "VoiceOver not run",
+    "Python tests could not collect under system Python because SciPy is unavailable",
+    "npm run build is blocked by the existing PROTOCOL.md hash mismatch in the saved validation record; direct Vite production build and projection check passed",
+    "hosted performance and hosted accessibility were not measured in this refresh"
+  ],
+  "researchData": "unchanged",
+  "emailsSent": 0
+}

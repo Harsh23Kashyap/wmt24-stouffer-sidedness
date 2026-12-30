@@ -2,6 +2,10 @@
 
 The study page: a Vite and TypeScript static site.
 
+Live page: https://harsh23kashyap.github.io/wmt24-stouffer-sidedness/
+
+The 30 December layout, accessibility and interaction checks are recorded in `../qa/refresh-2026-12-30.json`, with the captures in `../qa/screenshots/`.
+
 - `index.html`, `404.html`, `src/`: page markup, styles and scripts. `src/main.ts` drives the pair explorer.
 - `build/project_data.py`: writes `public/data.json` from `claims.json` and `results/run-1/per_lp.json` (`npm run data`).
 - `build/check_projection.py`: compares every field in `dist/data.json` with `claims.json` and `results/run-1/per_lp.json`; exit 1 on any difference (`npm run check`, after a build).

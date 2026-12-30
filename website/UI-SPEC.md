@@ -35,7 +35,7 @@ Light (default) and dark (prefers-color-scheme). Every text and line pair is dec
 
 ## Layout archetype
 
-Ranking-table split. First screen: left column with the question, what the paper did, and our reproduction result; right column a short excerpt of a ranking table (system pairs from the selected language pair would be live data, so the excerpt is drawn from the explorer's data after load). Below: "The paper" (method in plain terms, what we reproduced), "Our study" (the direction-aware step, its result, the chart, the limits), "Pair explorer" (one application view), then disclosures for methods, evidence, sources and licenses. Columns stack under 56rem and at 200% text.
+Ranking-table split. First screen: the question and development-slice reproduction result beside one real pair from the saved results. Next: the held-out result, interval chart and a short caveat. The pair explorer follows as the application. Paper context, validation details, methods and sources stay available in disclosures. Columns stack under 56rem and at 200% text. The public page keeps the result visible without requiring a reader to expand anything.
 
 ## Signature visualisation
 
@@ -52,7 +52,7 @@ One user-started playback: "Step through changed pairs" walks the changed pairs 
 
 ## Copy tone
 
-Plain and specific. Numbers carry denominators. Every claim sits under a heading that names its own setting: paper results under "The paper", our reproduction under "What we reproduced", the extension under "Our study". The differing result is framed as a difference in setup (sidedness of the Stouffer input), never as an error in the paper. No exclamation marks, no hype, no em or en dashes.
+First person for the work done here, with the paper's result clearly attributed to the paper. Numbers carry denominators. The short path names the 85 of 808 changed decisions and the interval first, then keeps validation and method details available below. The result is described as a difference in setup, not an error in the paper. No hype.
 
 ## References used
 
