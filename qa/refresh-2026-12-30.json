@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "releaseState": "local QA passed; publication pending",
+  "releaseState": "published; local and hosted browser checks passed; exact artifact and hosted bytes matched",
   "viewports": {
     "phone": 390,
     "tablet": 768,
@@ -184,9 +184,60 @@
   "limitations": [
     "VoiceOver not run",
     "Python tests could not collect under system Python because SciPy is unavailable",
-    "npm run build is blocked by the existing PROTOCOL.md hash mismatch in the saved validation record; direct Vite production build and projection check passed",
-    "hosted performance and hosted accessibility were not measured in this refresh"
+    "npm run build is blocked by the existing PROTOCOL.md hash mismatch in the saved validation record; npm ci, direct Vite production build and data projection check passed",
+    "Lighthouse scores are local lab results, not field data"
   ],
   "researchData": "unchanged",
-  "emailsSent": 0
+  "emailsSent": 0,
+  "publication": {
+    "head": "9305581d14d0573bac1b98aeb3f3e1926449177e",
+    "workflowRun": "52805257722",
+    "artifact": "18263502846",
+    "fileCount": 6,
+    "artifactLocalHostedBytesEqual": true
+  },
+  "hostedBrowserQA": {
+    "baseUrl": "https://harsh23kashyap.github.io/wmt24-stouffer-sidedness",
+    "checksPassed": 24,
+    "checksFailed": 0,
+    "axeStates": [
+      {
+        "name": "phone-default",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "desktop-default",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "desktop-dark",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "tablet-default",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "tablet-expanded",
+        "passes": 29,
+        "violations": []
+      },
+      {
+        "name": "phone-expanded",
+        "passes": 30,
+        "violations": []
+      },
+      {
+        "name": "selected-pair",
+        "passes": 30,
+        "violations": []
+      }
+    ],
+    "defaultPhoneHeightCssPx": 4861,
+    "consoleErrors": []
+  }
 }
