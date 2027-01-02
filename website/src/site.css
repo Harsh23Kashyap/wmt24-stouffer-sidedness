@@ -67,6 +67,39 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .chart .ann { font-family: var(--sans); }
 figcaption { margin-top: 16px; }
 
+.phone-interval { display: none; }
+@media (max-width: 600px) {
+  .chart { padding: 16px; }
+  .chart > svg { display: none; }
+  .phone-interval { display: block; }
+  .interval-track {
+    position: relative;
+    height: 2rem;
+    border-bottom: 1px solid var(--muted);
+  }
+  .interval-margin, .interval-range, .interval-estimate {
+    position: absolute;
+    display: block;
+  }
+  .interval-margin { left: 10%; inset-block: 0; border-inline-start: 2px dashed var(--accent); }
+  .interval-range { left: 33%; right: 26.5%; top: 50%; border-top: 2px solid var(--ink); }
+  .interval-estimate {
+    left: 52.5%;
+    top: 50%;
+    width: .65rem;
+    height: .65rem;
+    border-radius: 50%;
+    background: var(--ink);
+    transform: translate(-50%, -50%);
+  }
+  .interval-axis, .phone-interval dl > div { display: flex; justify-content: space-between; gap: .5rem; }
+  .interval-axis { color: var(--muted); margin-top: .25rem; }
+  .phone-interval dl { margin: .9rem 0 0; }
+  .phone-interval dl > div { flex-wrap: wrap; padding-block: .35rem; border-top: 1px solid var(--hair); }
+  .phone-interval dd { margin: 0; font-weight: 700; }
+}
+
+
 .explorer { padding-bottom: 16px; }
 .controls { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; margin: 24px 0; }
 .controls label, .controls legend { display: block; font-size: 0.875rem; color: var(--muted); margin-bottom: 4px; }
